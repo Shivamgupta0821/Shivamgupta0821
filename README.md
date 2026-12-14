@@ -1,1 +1,115 @@
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · shivamgupta0821</sub></p>
+<h1>Shivam Gupta</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Machine Learning| Deep Learning| RAG | LLMs | Passionate Software Developer | Problem Solver | Tech Explorer</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Ahmedabad</sub></p>
+<p><a href="https://github.com/shivamgupta0821">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/170224768?v=4" width="180" alt="Shivam Gupta GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · Cython</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 12 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>99 contributions · 30 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Machine Learning| Deep Learning| RAG | LLMs | Passionate Software Developer | Problem Solver | Tech Explorer</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>12</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>99</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shivamgupta0821"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shivam Gupta GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&repos=shivamgupta0821%2FDishdecoded-AI-nutrition-tracker%2Cshivamgupta0821%2Frag-document-assistant%2Cshivamgupta0821%2FPath2Place-Placement-Preparation-Platform%2Cshivamgupta0821%2Fchat-with-csv-ai&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&repos=shivamgupta0821%2FDishdecoded-AI-nutrition-tracker%2Cshivamgupta0821%2Frag-document-assistant%2Cshivamgupta0821%2FPath2Place-Placement-Preparation-Platform%2Cshivamgupta0821%2Fchat-with-csv-ai&v=recruiter-projects-1&mode=dark" width="100%" alt="Shivam Gupta selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Shivamgupta0821/Dishdecoded-AI-nutrition-tracker">Dishdecoded-AI-nutrition-tracker</a></h3>
+<p>AI-powered web app to recognize foods from images, estimate calories and nutrition using a Random Forest model trained on handcrafted color histogram</p>
+<p><sub>Python · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/Shivamgupta0821/Dishdecoded-AI-nutrition-tracker">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Shivamgupta0821/rag-document-assistant">rag-document-assistant</a></h3><p>A beginner-friendly Retrieval-Augmented Generation (RAG) system using LangChain, FAISS, and a local LLM.</p><p><sub>Python · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Shivamgupta0821/Path2Place-Placement-Preparation-Platform">Path2Place-Placement-Preparation-Platform</a></h3><p>A streak-based placement preparation platform that guides students through daily DSA and domain specific tasks using a disciplined, minimal-learning a</p><p><sub>TypeScript · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Shivamgupta0821/chat-with-csv-ai">chat-with-csv-ai</a></h3><p>Chat with CSV using RAG + LLM (Ollama) + FastAPI + React</p><p><sub>CSS · ⭐ 1</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Shivam Gupta technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>80% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>16% of public code</sub></td>
+<td width="20%" align="center"><strong>Cython</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=shivamgupta0821&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F170224768%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Shivam Gupta contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/shivamgupta0821">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Shivam Gupta · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shivamgupta0821">GitSkins</a></sub></p>
